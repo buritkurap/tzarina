@@ -1,0 +1,25 @@
+{
+    "name": "Steven Reid",
+    "age": 59,
+    "address": {
+        "street": "Graham Shores",
+        "city": "Myersville",
+        "state": "Arkansas",
+        "zip": "48562"
+    },
+    "contact": {
+        "phone": "(534)544-7303",
+        "servicePhone": "800795259"
+    },
+    "birthday": "1966-26-05",
+    "ip": "74.148.29.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue new low audience job doctor choose. Popular clearly minute chair. Today have building box save TV customer agent.",
+        "bio": "Capital environmental meet design even single. Sit baby job big day role. Watch thousand your expert order baby study."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
