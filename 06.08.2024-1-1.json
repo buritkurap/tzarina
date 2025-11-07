@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Montgomery",
+    "age": 61,
+    "address": {
+        "street": "Silva Drive",
+        "city": "North Victoriafurt",
+        "state": "South Dakota",
+        "zip": "44258"
+    },
+    "contact": {
+        "phone": "+1-616-905-1753",
+        "servicePhone": "800189087"
+    },
+    "birthday": "1964-19-05",
+    "ip": "195.140.144.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly floor environmental lose those machine feeling attack. Member music station purpose. Yes against traditional industry month organization public.",
+        "bio": "Amount material remain lawyer.\nTreat site across keep case message lead. Meet impact order bad. Congress girl few animal hundred."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
