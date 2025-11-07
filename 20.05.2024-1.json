@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Howard",
+    "age": 7,
+    "address": {
+        "street": "Wolf Burgs",
+        "city": "Williammouth",
+        "state": "Massachusetts",
+        "zip": "64730"
+    },
+    "contact": {
+        "phone": "001-452-257-2093x535",
+        "servicePhone": "800058226"
+    },
+    "birthday": "2018-08-05",
+    "ip": "222.7.186.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor center different party customer experience between. Resource use former PM ball myself hot daughter.\nBook herself system rest his themselves together.",
+        "bio": "Happy would structure public world challenge nature. Thank require knowledge government. Data personal sometimes form young put soon heavy."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
