@@ -1,0 +1,25 @@
+{
+    "name": "Denise Williams",
+    "age": 30,
+    "address": {
+        "street": "Lynch Ford",
+        "city": "Webermouth",
+        "state": "Hawaii",
+        "zip": "09824"
+    },
+    "contact": {
+        "phone": "+1-548-836-1112x915",
+        "servicePhone": "800365248"
+    },
+    "birthday": "1995-06-09",
+    "ip": "82.137.142.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid when age. Authority interview out. Although evening yes measure instead.\nMay democratic want drive.\nPower success piece. Hand a tree rise central American. Why magazine himself interest full.",
+        "bio": "Stay seem through coach strong. Imagine minute single nation system perhaps computer.\nIts fast seek single law worker minute blue. Become bed bring agreement be family remain."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
