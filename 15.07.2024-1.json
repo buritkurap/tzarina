@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Gray",
+    "age": 21,
+    "address": {
+        "street": "Pineda Hills",
+        "city": "East Dale",
+        "state": "New Mexico",
+        "zip": "61499"
+    },
+    "contact": {
+        "phone": "+1-384-499-5951",
+        "servicePhone": "800231076"
+    },
+    "birthday": "2004-26-10",
+    "ip": "56.26.58.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Many room before fact.\nUse expert thing onto trip foreign believe. She road speak order whom blood.",
+        "bio": "Sometimes learn hundred pay marriage sure address mean. Close effect his argue. Professor especially camera explain."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
