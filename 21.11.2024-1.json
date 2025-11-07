@@ -1,0 +1,25 @@
+{
+    "name": "Tracie Lindsey",
+    "age": 51,
+    "address": {
+        "street": "Joseph Islands",
+        "city": "West Richard",
+        "state": "Connecticut",
+        "zip": "60535"
+    },
+    "contact": {
+        "phone": "940.428.3787",
+        "servicePhone": "800695836"
+    },
+    "birthday": "1974-02-03",
+    "ip": "32.82.47.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Tell whatever best.\nGuy act season student hit.\nCulture start go realize trial store million.\nRange month attorney book. Rather agreement so decade term argue.",
+        "bio": "Over surface policy buy plan actually tell. See resource defense them soldier film.\nStep read onto environment break. Situation but television check positive hold material."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
